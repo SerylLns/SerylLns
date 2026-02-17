@@ -29,4 +29,4 @@ I mostly work with **Ruby on Rails** and modern web tooling, and I’m a very in
 
 ### ✍️ Writing & learning
 
-I’ve recently started writing technical articles to share what I learn, and experiments.
+I’ve recently started writing [technical articles](https://dev.to/seryllns_) to share what I learn, and experiments.
