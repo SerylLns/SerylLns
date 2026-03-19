@@ -1,32 +1,56 @@
-## Hi there 👋
-
-I’m **Seryl Lounis**, a developer from France 🇫🇷
-
----
-
-### 👨‍💻 About me
-
-I enjoy building web applications, experimenting with ideas, and learning by doing.
-
-I mostly work with **Ruby on Rails** and modern web tooling, and I’m a very interested of **scraping and automation**.
+<h1 align="center">Hey 👋, I'm Seryl</h1>
+<p align="center">
+  Developer from France 🇫🇷 <br>
+  Building, learning & experimenting 🚀
+</p>
 
 ---
 
-### 🛠 Tech I like to use
+## 👨‍💻 About me
 
-![Ruby](https://img.shields.io/badge/Ruby-CC342D?style=flat\&logo=ruby\&logoColor=white)
-![Rails](https://img.shields.io/badge/Rails-D30001?style=flat\&logo=rubyonrails\&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat\&logo=python\&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat\&logo=javascript\&logoColor=black)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat\&logo=postgresql\&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat\&logo=redis\&logoColor=white)
-![Stimulus](https://img.shields.io/badge/Stimulus-77E8B9?style=flat\&logo=hotwired\&logoColor=black)
-![Turbo](https://img.shields.io/badge/Turbo-5A29E4?style=flat\&logo=hotwired\&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat\&logo=vite\&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat\&logo=linux\&logoColor=black)
+- 💡 I enjoy building web applications and turning ideas into real projects  
+- 🧪 Curious about **scraping, automation**, and how things work under the hood  
+- ⚙️ Mainly working with **Ruby on Rails** and modern web tools  
+- 📈 Currently improving through **hands-on projects & experiments**
 
 ---
 
-### ✍️ Writing & learning
+## 🛠 Tech Stack
 
-I’ve recently started writing [technical articles](https://dev.to/seryllns_) to share what I learn, and experiments.
+<p>
+  <img src="https://img.shields.io/badge/Ruby-CC342D?style=flat&logo=ruby&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Rails-D30001?style=flat&logo=rubyonrails&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Stimulus-77E8B9?style=flat&logo=hotwired&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Turbo-5A29E4?style=flat&logo=hotwired&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black"/>
+</p>
+
+---
+
+## 📚 Writing & Learning
+
+📝 I share what I learn and build on  
+👉 https://dev.to/seryllns_
+
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=SerylLns&theme=tokyonight" />
+  <br/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SerylLns&layout=compact&theme=tokyonight" />
+</p>
+
+---
+
+## 🚀 Current focus
+
+- Improving my backend skills (Rails & Python)
+- Building real-world projects
+- Exploring automation & data 
