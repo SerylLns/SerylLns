@@ -35,7 +35,7 @@
 ## 📚 Writing & Learning
 
 📝 I share what I learn and build on  
-👉 https://dev.to/seryllns_
+👉 [Dev.to](https://dev.to/seryllns_)
 
 ---
 
