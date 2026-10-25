@@ -1,28 +1,33 @@
-<h1 align="center">Hey 👋, I'm Seryl</h1>
-  <p align="center">
-    Developer from France 🇫🇷 · Ruby on Rails
-  </p>
+# Seryl Lounis
 
-  <p align="center">
-    <img src="https://img.shields.io/badge/Ruby-CC342D?style=for-the-badge&logo=ruby&logoColor=white"/>
-    <img src="https://img.shields.io/badge/Rails-D30001?style=for-the-badge&logo=rubyonrails&logoColor=white"/>
-    <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-    <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-    <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
-    <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white"/>
-    <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
-    <img src="https://img.shields.io/badge/Shell-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white"/>
-    <img src="https://img.shields.io/badge/Turbo-5A29E4?style=for-the-badge&logo=hotwired&logoColor=white"/>
-    <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
-    <img src="https://img.shields.io/badge/Go-00ADD8?logo=Go&logoColor=white&style=for-the-badge"/>
-  </p>
+Backend developer (Ruby on Rails), based in Gap, France. Full remote.
 
-  ---
+Five years on a B2B short-term-rental SaaS: billing engine, API integrations,
+automation, performance and observability. Outside work I build and maintain
+open source and a few products of my own.
 
-  <p align="center">
-    <img src="https://streak-stats.demolab.com/?user=SerylLns&theme=tokyonight" />
-  </p>
+## Projects
 
-  <p align="center">
-    <a href="https://dev.to/seryllns_">📝 Blog</a>
-  </p>
+- **[data_porter](https://github.com/SerylLns/data_porter)**: Rails engine for
+  CSV, XLSX, JSON and API imports. Declarative DSL, dry-run, tenant-scoped
+  imports. 18 releases, ~660 specs, used in production in three apps.
+- **[WhatsRB Cloud](https://whatsrb.com)**: AI agents that turn WhatsApp
+  messages into structured actions. Rails 8, signed webhooks, SDKs for Ruby,
+  Python and TypeScript. [Engineering blog](https://whatsrb.com/blog).
+- **[ROK-Template](https://github.com/SerylLns/ROK-Template)**: opinionated,
+  dark-first Rails 8 starter with Phlex 2, RubyUI, Tailwind v4 and Hotwire.
+- **[llm-gateway](https://github.com/SerylLns/llm-gateway)**: OpenAI-compatible
+  proxy with multi-key rotation, fallback and rate limiting (FastAPI).
+
+## Writing
+
+Technical articles on [dev.to](https://dev.to/seryllns_), including a 16-part
+series on building a Rails engine from architecture to RubyGems.
+
+## Stack
+
+Ruby, Rails, PostgreSQL, Sidekiq, Solid Queue, Hotwire, Docker, GitHub Actions.
+
+## Contact
+
+[seryl.dev](https://seryl.dev) · contact@seryl.dev · [LinkedIn](https://www.linkedin.com/in/seryllns/)
