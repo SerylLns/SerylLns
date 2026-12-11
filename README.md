@@ -8,12 +8,14 @@ open source and a few products of my own.
 
 ## Projects
 
+- **[data_teller](https://github.com/SerylLns/data_teller)**: Rails engine for
+  natural-language data access in multi-tenant apps. The LLM never writes SQL:
+  it picks names from a closed list, then a compiler builds the ActiveRecord
+  query and adds the tenant filter itself. Work in progress.
+  [Why I built it this way](https://dev.to/seryllns_/building-datateller-0-why-i-dont-let-an-llm-write-sql-2hjl).
 - **[data_porter](https://github.com/SerylLns/data_porter)**: Rails engine for
   CSV, XLSX, JSON and API imports. Declarative DSL, dry-run, tenant-scoped
   imports. 18 releases, ~660 specs, used in production in three apps.
-- **[WhatsRB Cloud](https://whatsrb.com)**: AI agents that turn WhatsApp
-  messages into structured actions. Rails 8, signed webhooks, SDKs for Ruby,
-  Python and TypeScript. [Engineering blog](https://whatsrb.com/blog).
 - **[ROK-Template](https://github.com/SerylLns/ROK-Template)**: opinionated,
   dark-first Rails 8 starter with Phlex 2, RubyUI, Tailwind v4 and Hotwire.
 - **[llm-gateway](https://github.com/SerylLns/llm-gateway)**: OpenAI-compatible
